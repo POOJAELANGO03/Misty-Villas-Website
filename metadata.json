@@ -1,0 +1,6 @@
+{
+  "name": "The Misty Villas by Delight Stays",
+  "description": "Luxury 3, 5, and 6 bedroom private pool villas with scenic views, indoor game zone, poolside gazebo, and 24/7 caretaker service by Delight Stays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
